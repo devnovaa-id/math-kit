@@ -1,0 +1,39 @@
+{
+  "name": "@devnovaa-id/math-kit",
+  "version": "1.0.0",
+  "description": "Ultra-fast async TypeScript math library covering all arithmetic concepts",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "node --import tsx --test test/**/*.test.ts",
+    "prepublishOnly": "npm run build",
+    "readme": "tsx scripts/readme-generator.ts"
+  },
+  "keywords": [
+    "math",
+    "arithmetic",
+    "async",
+    "typescript",
+    "ultra-fast"
+  ],
+  "author": "devnovaa-id",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-morph": "^27.0.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.0.0"
+  }
+}

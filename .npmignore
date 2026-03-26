@@ -1,0 +1,33 @@
+# Source files (will be compiled to dist)
+src/
+test/
+scripts/
+
+# TypeScript config
+tsconfig.json
+
+# Development files
+.gitignore
+.npmignore
+.prettierrc
+.eslintrc*
+
+# Test files
+coverage/
+test-results/
+
+# Build tools
+node_modules/
+npm-debug.log*
+
+# Environment files
+.env*
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
